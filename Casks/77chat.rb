@@ -1,6 +1,6 @@
 cask "77chat" do
-  version "0.1.3"
-  sha256 "e97bff5f0729abbaa510e4c9cb893a12d1339bf6734ba4057b8e34fe10091461"
+  version "0.1.4"
+  sha256 "c01679268876fb543109eec97b0d16befd349695f5366fb439b65157dad84572"
 
   url "https://github.com/77ware/homebrew-tap/releases/download/77chat-v#{version}/77chat-#{version}-macOS-arm64.zip"
   name "77chat"
