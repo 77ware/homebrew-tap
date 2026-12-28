@@ -1,10 +1,10 @@
 cask "77chat" do
-  version "0.1.20"
-  sha256 "c01432e7fba2f671138e0cde3010911d330de94b9dc3f46d7f50159b7b998892"
+  version "0.1.21"
+  sha256 "d5057cd1438b7da312615a23fe9a53782fb73f0434dbf9294e6d6c9613e0f9f7"
 
   url "https://github.com/77ware/homebrew-tap/releases/download/77chat-v#{version}/77chat-#{version}-macOS-arm64.zip"
   name "77chat"
-  desc "Encrypted direct and group messaging"
+  desc "Encrypted messaging and one-to-one audio calls"
   homepage "https://github.com/77ware/homebrew-tap"
 
   depends_on arch: :arm64
